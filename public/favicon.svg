@@ -1,10 +1,5 @@
 <svg width="220" height="220" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
-  <style>
-    path { stroke: #18181b; }
-    @media (prefers-color-scheme: dark) { path { stroke: #fafafa; } }
-  </style>
-  <path d="M 12 12 H 110 A 98 98 0 0 1 110 208 H 12
-           L 12 68 H 24 L 71 136 L 118 68 H 130 L 130 156"
-        fill="none" stroke-width="24"
-        stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M 0 0 H 110 A 110 110 0 0 1 110 220 H 0 Z" fill="#e11d2b"/>
+  <path d="M 33.7 170.7 L 33.7 46.7 L 99.7 104.7 L 165.7 46.7 L 165.7 170.7 L 141.7 170.7 L 141.7 99.7 L 99.7 136.7 L 57.7 99.7 L 57.7 170.7 Z"
+        fill="#fafafa"/>
 </svg>
