@@ -53,7 +53,9 @@ export function initScrollSpy({
   const compute = () => {
     if (pinned) return setActive(pinned);
     if (atBottom()) return setActive(sections[sections.length - 1].id);
-    let active = sections[0].id;
+    // Null until the first section's top crosses the offset line, so intro
+    // content above the first heading doesn't spuriously highlight it.
+    let active: string | null = null;
     for (const el of sections) {
       if (el.getBoundingClientRect().top - topOffset <= 1) active = el.id;
     }
