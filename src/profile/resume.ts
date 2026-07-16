@@ -47,18 +47,19 @@ interface Language {
 export const resume = {
   name: 'Mario Dias',
   tagline: 'AI & Software Engineer',
-  location: 'Mumbai, Maharashtra, India',
+  location: 'Melbourne, Victoria, Australia',
   email: 'mario.dias3100@gmail.com',
   about: [
-    "I'm an AI engineer with a strong backend and data-engineering background. I've built scalable systems with Java, Spring, Python, and Databricks, and I spend most of my time integrating AI into enterprise workflows using LangGraph, FastAPI, and Azure OpenAI.",
-    "These days I work in applied AI, building intelligent systems and agents that solve real business problems. I care about production-grade engineering as much as the model behind it, and I'm happiest working at the intersection of software engineering and AI.",
+    "I'm an AI engineer with 4 years of industry experience and a strong background in backend and data engineering. At UBS, I built scalable systems using Java, Spring, Python, and Databricks, and integrated AI into enterprise workflows using LangGraph, FastAPI, and Azure OpenAI, developing intelligent systems and agents that solve real-world business problems.",
+    "I'm now pursuing a Master of AI at RMIT (graduating 2028) to deepen my expertise in machine learning and AI systems, building on my production-grade engineering experience.",
+    "I bring 4 years of hands-on experience shipping enterprise AI combined with strong software engineering fundamentals, and I'm eager to work at the intersection of software engineering and artificial intelligence. Open to internship and part-time opportunities in AI/ML engineering.",
   ],
   experience: [
     {
       role: 'AI & Software Engineer',
       org: 'UBS',
       location: 'Navi Mumbai, India',
-      period: 'Jul 2022 – Present',
+      period: 'Jul 2022 – Jul 2026',
       bullets: [
         'Built a real-time audio-based RAG assistant for the CEO, CFO, and Investor Relations team to generate context-aware, low-latency talking points during quarterly earnings calls using Azure Speech, Azure OpenAI, FAISS, and FastAPI.',
         'Developed ampliFi Data Integrity, a configurable machine learning-based anomaly detection system for financial datasets to early detect and prevent data quality issues, using SynapseML, Databricks and MLFlow.',
@@ -92,6 +93,12 @@ export const resume = {
     },
   ] satisfies Experience[],
   education: [
+    {
+      qualification: 'Master of Artificial Intelligence',
+      institution: 'RMIT University, Melbourne',
+      period: 'Jul 2026 – Jun 2028 (expected)',
+      result: '',
+    },
     {
       qualification: 'Bachelor of Engineering in Computer Engineering',
       institution: 'Fr. Conceicao Rodrigues College of Engineering, Mumbai',

@@ -13,6 +13,11 @@ export default defineConfig({
   site: 'https://itsmariodias.github.io',
   output: 'static',
   integrations: [tailwind()],
+  vite: {
+    // pdfkit (used by the /resume.pdf build-time endpoint) reads font/AFM data
+    // from its package dir at runtime, which breaks if Vite bundles it.
+    ssr: { external: ['pdfkit'] },
+  },
   markdown: {
     shikiConfig: {
       themes: {
