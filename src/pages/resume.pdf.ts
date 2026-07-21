@@ -202,7 +202,11 @@ export const GET: APIRoute = async () => {
 
   doc.end();
   const pdf = await rendered;
+  const filename = 'Mario Dias - Resume.pdf';
   return new Response(new Uint8Array(pdf), {
-    headers: { 'Content-Type': 'application/pdf' },
+    headers: {
+      'Content-Type': 'application/pdf',
+      'Content-Disposition': `attachment; filename="${filename}"`,
+    },
   });
 };
