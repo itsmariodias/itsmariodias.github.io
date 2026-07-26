@@ -25,7 +25,7 @@ export const GET: APIRoute = async () => {
   const doc = new PDFDocument({
     size: 'A4',
     margins: { top: 40, bottom: 42, left: MARGIN, right: MARGIN },
-    info: { Title: `${resume.name} - CV`, Author: resume.name },
+    info: { Title: `${resume.name} - Resume`, Author: resume.name },
   });
   doc.registerFont('sans', inter('400-normal'));
   doc.registerFont('sans-bold', inter('700-normal'));
