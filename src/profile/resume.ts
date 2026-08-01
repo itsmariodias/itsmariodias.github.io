@@ -56,7 +56,7 @@ export const resume = {
   ],
   experience: [
     {
-      role: 'AI & Software Engineer',
+      role: 'AI Engineer',
       org: 'UBS',
       location: 'Navi Mumbai, India',
       period: 'Jul 2022 – Jul 2026',
@@ -68,12 +68,13 @@ export const resume = {
         'Designed and optimised an ETL pipeline in Databricks ingesting millions of records for daily balance-sheet reporting, using a concurrent queue to process data from 13+ regions across 100+ daily jobs.',
         'Boosted the performance of critical Databricks jobs from 45 minutes to under 8 minutes, significantly enhancing data availability, reducing costs, and improving operational efficiency.',
         'Played a key role in the development of an efficient Automation Testing framework for the application, leveraging Spring and Cucumber to encourage Behaviour-Driven Development and reduce testing time, leading to increased release cycles.',
+        'Spearheaded the modernization of the Global Daily Balance Sheet application by upgrading microservices to the latest libraries and SDKs, and developing new Spring-based microservices using OOP and reactive programming, while also implementing comprehensive unit and component testing.',
         'Recognised as a UBS Certified Gold Engineer for technical excellence and consistent delivery.',
         'Core member of the UBS AI Ventures Challenge, mentoring graduates on AI and innovation against real-world business problem statements.',
       ],
     },
     {
-      role: 'Web Intern',
+      role: 'Website Operations Intern',
       org: 'Kindness Unlimited',
       location: 'Mumbai, India',
       period: 'Dec 2019 – Dec 2020',
@@ -151,11 +152,11 @@ export const resume = {
     { title: 'Deep Learning Specialization', issuer: 'DeepLearning.AI', year: '2020', url: 'https://www.coursera.org/account/accomplishments/specialization/NYHFDZ3YFQGR' },
   ] satisfies Certification[],
   skills: {
-    Programming: ['Python', 'Java'],
-    'AI / ML': ['Generative AI', 'NLP', 'Agentic AI', 'Forecasting', 'Anomaly Detection', 'Retrieval-Augmented Generation (RAG)'],
-    Frameworks: ['LangChain', 'LangGraph', 'FastAPI', 'Spring Framework'],
-    'Data & Cloud': ['Databricks', 'Apache Spark', 'Microsoft Azure', 'PostgreSQL'],
-    Tools: ['Kubernetes', 'Power BI', 'GitLab CI/CD', 'Docker', 'MLflow'],
+    Programming: ['Python', 'Java', 'SQL', 'TypeScript'],
+    'AI & Machine Learning': ['LLMs', 'Generative AI', 'Agentic AI', 'RAG', 'LangChain', 'LangGraph', 'NLP', 'Prompt Engineering', 'Forecasting', 'Anomaly Detection', 'MCP', 'Agent Skills'],
+    Backend: ['FastAPI', 'Spring Boot', 'Spring WebFlux', 'REST APIs', 'Azure EventHubs', 'Project Reactor'],
+    'Data & Cloud': ['Databricks', 'Apache Spark', 'PostgreSQL', 'Microsoft Azure', 'MLflow'],
+    Tools: ['Docker', 'Kubernetes', 'Git', 'GitLab CI/CD', 'Power BI'],
   } satisfies Record<string, string[]>,
   interests: [
     { icon: 'home', label: 'Home Automation' },
