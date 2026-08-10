@@ -13,7 +13,7 @@ interface Props {
   ogImage?: string;
 }
 
-const { title, description = 'Mario Dias. Resume and writing.', canonicalUrl, ogImage = '/og-image.png' } = Astro.props;
+const { title, description = 'Personal website and blog of Mario Dias. I write about AI, software development, and home automation, among other things.', canonicalUrl, ogImage = '/og-image.png' } = Astro.props;
 const canonical = canonicalUrl ?? new URL(Astro.url.pathname, Astro.site).toString();
 const ogImageUrl = new URL(ogImage, Astro.site).toString();
 
