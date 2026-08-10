@@ -46,7 +46,7 @@ interface Language {
 
 export const resume = {
   name: 'Mario Dias',
-  tagline: 'AI & Software Engineer',
+  tagline: 'AI Engineer',
   location: 'Melbourne, Victoria, Australia',
   email: 'mario.dias3100@gmail.com',
   about: [

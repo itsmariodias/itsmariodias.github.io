@@ -37,10 +37,17 @@ export async function getStaticPaths() {
 // cover panel in the cover-baked layout.
 const foreground = (title: string, textWidth = 1040) => {
   const len = title.length;
-  const fontSize = len > 70 ? 52 : len > 38 ? 62 : 74;
-  const maxChars = Math.max(10, Math.floor(textWidth / (fontSize * 0.52)));
-  const lineHeight = Math.round(fontSize * 1.18);
-  const allLines = wrap(title, maxChars);
+  const isCoverLayout = textWidth < 700;
+  let fontSize = len > 60 ? (isCoverLayout ? 48 : 52) : len > 35 ? (isCoverLayout ? 54 : 62) : (isCoverLayout ? 64 : 74);
+  let maxChars = Math.max(10, Math.floor(textWidth / (fontSize * 0.47)));
+  let allLines = wrap(title, maxChars);
+
+  if (allLines.length > 3 && fontSize > 40) {
+    fontSize -= 6;
+    maxChars = Math.max(10, Math.floor(textWidth / (fontSize * 0.47)));
+    allLines = wrap(title, maxChars);
+  }
+
   const lines = allLines.slice(0, 3);
   if (allLines.length > 3) {
     // Overflow: trim the last visible line so the ellipsis still fits.
@@ -50,17 +57,26 @@ const foreground = (title: string, textWidth = 1040) => {
     }
     lines[2] = last.replace(/[\s.,;:]+$/, '') + '…';
   }
-  const startY = 360;
+
+  const lineHeight = Math.round(fontSize * 1.18);
+  const gapBelowBaseline = Math.max(26, Math.round(fontSize * 0.45));
+  const capHeight = Math.round(fontSize * 0.75);
+  const groupHeight = (lines.length - 1) * lineHeight + gapBelowBaseline + 8 + capHeight;
+  const startY = Math.round(345 + capHeight - groupHeight / 2);
+  const lastLineY = startY + (lines.length - 1) * lineHeight;
+  const redBarY = lastLineY + gapBelowBaseline;
+
   const tspans = lines
     .map((line, i) => `<tspan x="80" y="${startY + i * lineHeight}">${escapeXml(line)}</tspan>`)
     .join('');
+
   return `
     ${monogram(80, 68, MONOGRAM_SIZE)}
     <text x="156" y="98" font-family="${FONT}" font-size="28" font-weight="700" fill="${INK}">Mario Dias</text>
     <text x="156" y="130" font-family="${FONT}" font-size="20" font-weight="700" letter-spacing="3" fill="${ACCENT}">BLOG</text>
     <text font-family="${FONT}" font-size="${fontSize}" font-weight="800" letter-spacing="-1" fill="${INK}">${tspans}</text>
-    <rect x="82" y="${Math.min(startY + (lines.length - 1) * lineHeight + 26, 520)}" width="76" height="8" rx="4" fill="${ACCENT}"/>
-    <text x="80" y="568" font-family="${FONT}" font-size="24" font-weight="500" fill="${MUTED}">itsmariodias.github.io</text>`;
+    <rect x="82" y="${redBarY}" width="76" height="8" rx="4" fill="${ACCENT}"/>
+    <text x="80" y="566" font-family="${FONT}" font-size="28" font-weight="500" fill="${MUTED}">itsmariodias.github.io</text>`;
 };
 
 export const GET: APIRoute = async ({ props }) => {
