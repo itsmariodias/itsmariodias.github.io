@@ -9,10 +9,12 @@ import remarkPullquote from './src/plugins/remark-pullquote.mjs';
 import remarkMermaid from './src/plugins/remark-mermaid.mjs';
 import rehypeImageBg from './src/plugins/rehype-image-bg.mjs';
 
+import sitemap from '@astrojs/sitemap';
+
 export default defineConfig({
   site: 'https://itsmariodias.github.io',
   output: 'static',
-  integrations: [tailwind()],
+  integrations: [tailwind(), sitemap()],
   vite: {
     // pdfkit (used by the /resume.pdf build-time endpoint) reads font/AFM data
     // from its package dir at runtime, which breaks if Vite bundles it.
