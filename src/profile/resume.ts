@@ -98,7 +98,7 @@ export const resume = {
       qualification: 'Master of Artificial Intelligence',
       institution: 'RMIT University, Melbourne',
       period: 'Jul 2026 – Jun 2028 (expected)',
-      result: '',
+      result: 'Current GPA: 4.0 / 4',
     },
     {
       qualification: 'Bachelor of Engineering in Computer Engineering',
@@ -153,7 +153,7 @@ export const resume = {
   ] satisfies Certification[],
   skills: {
     Programming: ['Python', 'Java', 'SQL', 'TypeScript'],
-    'AI & Machine Learning': ['LLMs', 'Generative AI', 'Agentic AI', 'RAG', 'LangChain', 'LangGraph', 'NLP', 'Prompt Engineering', 'Forecasting', 'Anomaly Detection', 'MCP', 'Agent Skills'],
+    'AI & Machine Learning': ['LLMs', 'Generative AI', 'Agentic AI', 'RAG', 'LangChain', 'LangGraph', 'NLP', 'Prompt Engineering', 'Forecasting', 'Anomaly Detection', 'MCP', 'Agent Skills', 'Bayesian Statistics'],
     Backend: ['FastAPI', 'Spring Boot', 'Spring WebFlux', 'REST APIs', 'Azure EventHubs', 'Project Reactor'],
     'Data & Cloud': ['Databricks', 'Apache Spark', 'PostgreSQL', 'Microsoft Azure', 'MLflow'],
     Tools: ['Docker', 'Kubernetes', 'Git', 'GitLab CI/CD', 'Power BI'],
